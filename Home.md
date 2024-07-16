@@ -1,6 +1,6 @@
 ![fghgh](https://github.com/user-attachments/assets/9939d16e-ebe2-4d90-8786-7b4fb987ff67)
-
-# Synopsis
+---
+## Synopsis
 
 detectEVE is an open-source Snakemake tool designed for the fast and precise detection of EVEs in genomic assemblies, offering high user flexibility. 
 
