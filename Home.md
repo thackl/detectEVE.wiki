@@ -2,7 +2,7 @@
 ---
 ## Synopsis
 
-detectEVE is an open-source Snakemake tool designed for the fast and precise detection of EVEs in genomic assemblies, offering high user flexibility. 
+detectEVE is an open-source Snakemake tool designed for the fast and precise detection of nrEVEs in genomic assemblies, offering high user flexibility. 
 
 ```
  # download workflow
