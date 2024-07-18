@@ -3,3 +3,5 @@
 * [Installation](https://github.com/thackl/detectEVE/wiki/Installation)
 * [database setup](https://github.com/thackl/detectEVE/wiki/database-setup)
 * [Tutorial](https://github.com/thackl/detectEVE/wiki/Tutorial)
+* [Advanced settings](https://github.com/thackl/detectEVE/wiki/Advanced-settings)
+* [FAQ](https://github.com/thackl/detectEVE/wiki/FAQ)
