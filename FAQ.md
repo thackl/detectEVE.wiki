@@ -11,3 +11,12 @@ In theory, yes, however detectEVE is not optimized yet to distinguish between re
 ## Why were EVEs from dsDNA viruses excluded?
 
 We have specifically chosen to exclude viral dsDNA virus-derived from the default analysis in _detectEVE_. While it is theoretically possible to use detectEVE for these detections, the differentiation between partial sequences of exogenous dsDNA viruses in genome assemblies and viral integrations remains challenging. Several specialized approaches have been developed for the identification of prophages in complete microbial genomes (e.g. Phage_Finder or Prophinder, _detectEVE_, however, provides an open framework for future developments which can include the detection of all EVE types.
+
+---
+
+## Can I restart a run if it stopped/failed without starting from scratch again?
+
+It is possible to restart a run and skip steps that have already been completed, if for some reason it did not reach full completion. To do so, specify the same output folder when you execute _detectEVE_:
+```
+./detectEVE -o previous-output-folder [<in.fa> ...]
+```
