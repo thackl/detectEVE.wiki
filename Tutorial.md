@@ -53,7 +53,7 @@ detectEVE will create an output folder `detectEVE-(time)` if not otherwise speci
 ./detectEVE -h``
 ```
 ---
-After some time, you will receive your output files with the following EVE hits:
+After some time, you will receive your output files with the following EVE hits (values may vary depending on the version of the database you are using. These results date to July 2024):
 
 `ATLV01_cut-validatEVEs.tsv` after `RVDB.dmnd` search:
 
